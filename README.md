@@ -43,13 +43,11 @@ An end-to-end data cleaning, **Star Schema** modeling, and interactive **Streaml
 
 ## Screenshots
 
-> Add your screenshots to `docs/screenshots/` and update the links below.
+### Overview (All 20,955 Listings)
+![Dashboard Overview](docs/screenshots/Screenshot%20from%202026-11-27%2012-07-18.png)
 
-<!--
-![Dashboard Overview](docs/screenshots/overview.png)
-![Cuisines and Dishes](docs/screenshots/cuisines_dishes.png)
-![Google Maps Restaurant Locator](docs/screenshots/google_maps_locator.png)
--->
+### Filtered View (City Zones: Banashankari & Bellandur)
+![Filtered Dashboard View](docs/screenshots/Screenshot%20from%202026-11-27%2012-07-39.png)
 
 ---
 
