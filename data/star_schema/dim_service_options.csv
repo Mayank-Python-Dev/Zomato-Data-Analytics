@@ -1,0 +1,5 @@
+service_opt_sk,online_order,book_table
+1,False,False
+2,False,True
+3,True,False
+4,True,True

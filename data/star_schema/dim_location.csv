@@ -1,0 +1,418 @@
+location_sk,location,listed_in_city
+1,BTM,BTM
+2,BTM,Bannerghatta Road
+3,BTM,Basavanagudi
+4,BTM,Bellandur
+5,BTM,Brigade Road
+6,BTM,Brookefield
+7,BTM,Frazer Town
+8,BTM,JP Nagar
+9,BTM,Jayanagar
+10,BTM,Koramangala 4th Block
+11,BTM,Koramangala 5th Block
+12,BTM,Koramangala 6th Block
+13,BTM,Koramangala 7th Block
+14,Banashankari,Banashankari
+15,Banashankari,Basavanagudi
+16,Banashankari,Bellandur
+17,Banashankari,Jayanagar
+18,Banaswadi,Frazer Town
+19,Banaswadi,Kalyan Nagar
+20,Banaswadi,Kammanahalli
+21,Bannerghatta Road,BTM
+22,Bannerghatta Road,Bannerghatta Road
+23,Bannerghatta Road,Basavanagudi
+24,Bannerghatta Road,JP Nagar
+25,Bannerghatta Road,Jayanagar
+26,Basavanagudi,Banashankari
+27,Basavanagudi,Basavanagudi
+28,Basavanagudi,Jayanagar
+29,Basavanagudi,Lavelle Road
+30,Basaveshwara Nagar,Malleshwaram
+31,Basaveshwara Nagar,Rajajinagar
+32,Bellandur,Bellandur
+33,Bellandur,HSR
+34,Bellandur,Marathahalli
+35,Bellandur,Sarjapur Road
+36,Bellandur,Whitefield
+37,Bommanahalli,BTM
+38,Bommanahalli,Bannerghatta Road
+39,Bommanahalli,Electronic City
+40,Bommanahalli,HSR
+41,Bommanahalli,JP Nagar
+42,Bommanahalli,Koramangala 4th Block
+43,Bommanahalli,Koramangala 6th Block
+44,Bommanahalli,Sarjapur Road
+45,Brigade Road,Brigade Road
+46,Brigade Road,Church Street
+47,Brigade Road,Lavelle Road
+48,Brigade Road,Residency Road
+49,Brookefield,Brookefield
+50,Brookefield,Marathahalli
+51,Brookefield,Whitefield
+52,CV Raman Nagar,Bannerghatta Road
+53,CV Raman Nagar,Indiranagar
+54,CV Raman Nagar,Marathahalli
+55,CV Raman Nagar,Old Airport Road
+56,Central Bangalore,Brigade Road
+57,Central Bangalore,Lavelle Road
+58,Church Street,Brigade Road
+59,Church Street,Church Street
+60,Church Street,Lavelle Road
+61,City Market,Banashankari
+62,City Market,Basavanagudi
+63,City Market,Brigade Road
+64,City Market,Church Street
+65,City Market,Frazer Town
+66,City Market,Lavelle Road
+67,Commercial Street,Brigade Road
+68,Commercial Street,Church Street
+69,Commercial Street,Frazer Town
+70,Commercial Street,Indiranagar
+71,Commercial Street,Lavelle Road
+72,Cunningham Road,Brigade Road
+73,Cunningham Road,Church Street
+74,Cunningham Road,Frazer Town
+75,Cunningham Road,MG Road
+76,Domlur,Brigade Road
+77,Domlur,Indiranagar
+78,Domlur,Koramangala 4th Block
+79,Domlur,Koramangala 6th Block
+80,Domlur,Old Airport Road
+81,East Bangalore,Bellandur
+82,East Bangalore,Brookefield
+83,East Bangalore,Indiranagar
+84,East Bangalore,Marathahalli
+85,East Bangalore,Old Airport Road
+86,East Bangalore,Sarjapur Road
+87,East Bangalore,Whitefield
+88,Ejipura,BTM
+89,Ejipura,Brigade Road
+90,Ejipura,HSR
+91,Ejipura,Indiranagar
+92,Ejipura,Koramangala 4th Block
+93,Ejipura,Koramangala 6th Block
+94,Electronic City,BTM
+95,Electronic City,Bannerghatta Road
+96,Electronic City,Electronic City
+97,Electronic City,Sarjapur Road
+98,Frazer Town,Bellandur
+99,Frazer Town,Brigade Road
+100,Frazer Town,Church Street
+101,Frazer Town,Frazer Town
+102,Frazer Town,Malleshwaram
+103,Frazer Town,Residency Road
+104,HBR Layout,Brigade Road
+105,HBR Layout,Frazer Town
+106,HBR Layout,Kalyan Nagar
+107,HBR Layout,Kammanahalli
+108,HSR,BTM
+109,HSR,Bannerghatta Road
+110,HSR,Basavanagudi
+111,HSR,Bellandur
+112,HSR,Brigade Road
+113,HSR,HSR
+114,HSR,Koramangala 4th Block
+115,HSR,Koramangala 5th Block
+116,HSR,Koramangala 6th Block
+117,HSR,Sarjapur Road
+118,Hebbal,JP Nagar
+119,Hebbal,New BEL Road
+120,Hennur,Frazer Town
+121,Hennur,Kalyan Nagar
+122,Hennur,Kammanahalli
+123,Hosur Road,BTM
+124,Hosur Road,Electronic City
+125,Hosur Road,HSR
+126,Hosur Road,Koramangala 4th Block
+127,"ITPL Main Road, Whitefield",BTM
+128,"ITPL Main Road, Whitefield",Brookefield
+129,"ITPL Main Road, Whitefield",Indiranagar
+130,"ITPL Main Road, Whitefield",Marathahalli
+131,"ITPL Main Road, Whitefield",Whitefield
+132,Indiranagar,Bellandur
+133,Indiranagar,Brigade Road
+134,Indiranagar,Church Street
+135,Indiranagar,Frazer Town
+136,Indiranagar,HSR
+137,Indiranagar,Indiranagar
+138,Indiranagar,Koramangala 6th Block
+139,Indiranagar,MG Road
+140,Indiranagar,Old Airport Road
+141,Infantry Road,Brigade Road
+142,Infantry Road,Church Street
+143,Infantry Road,Lavelle Road
+144,JP Nagar,BTM
+145,JP Nagar,Banashankari
+146,JP Nagar,Bannerghatta Road
+147,JP Nagar,Basavanagudi
+148,JP Nagar,JP Nagar
+149,JP Nagar,Jayanagar
+150,Jakkur,Frazer Town
+151,Jalahalli,Basavanagudi
+152,Jalahalli,New BEL Road
+153,Jayanagar,BTM
+154,Jayanagar,Banashankari
+155,Jayanagar,Bannerghatta Road
+156,Jayanagar,Basavanagudi
+157,Jayanagar,JP Nagar
+158,Jayanagar,Jayanagar
+159,Jayanagar,Koramangala 5th Block
+160,Jayanagar,Koramangala 7th Block
+161,Jayanagar,Rajajinagar
+162,Jeevan Bhima Nagar,Brigade Road
+163,Jeevan Bhima Nagar,Indiranagar
+164,Jeevan Bhima Nagar,Marathahalli
+165,Jeevan Bhima Nagar,Old Airport Road
+166,KR Puram,Brookefield
+167,KR Puram,Whitefield
+168,Kaggadasapura,Indiranagar
+169,Kaggadasapura,Marathahalli
+170,Kaggadasapura,Old Airport Road
+171,Kalyan Nagar,Frazer Town
+172,Kalyan Nagar,Kalyan Nagar
+173,Kalyan Nagar,Kammanahalli
+174,Kammanahalli,Brigade Road
+175,Kammanahalli,Frazer Town
+176,Kammanahalli,Kalyan Nagar
+177,Kammanahalli,Kammanahalli
+178,Kanakapura Road,Bannerghatta Road
+179,Kanakapura Road,JP Nagar
+180,Kengeri,Kalyan Nagar
+181,Koramangala,BTM
+182,Koramangala,HSR
+183,Koramangala,Koramangala 4th Block
+184,Koramangala 1st Block,BTM
+185,Koramangala 1st Block,Bellandur
+186,Koramangala 1st Block,HSR
+187,Koramangala 1st Block,Koramangala 4th Block
+188,Koramangala 1st Block,Koramangala 5th Block
+189,Koramangala 1st Block,Koramangala 6th Block
+190,Koramangala 2nd Block,BTM
+191,Koramangala 3rd Block,BTM
+192,Koramangala 3rd Block,HSR
+193,Koramangala 3rd Block,Jayanagar
+194,Koramangala 3rd Block,Koramangala 4th Block
+195,Koramangala 3rd Block,Koramangala 7th Block
+196,Koramangala 4th Block,BTM
+197,Koramangala 4th Block,Basavanagudi
+198,Koramangala 4th Block,HSR
+199,Koramangala 4th Block,Jayanagar
+200,Koramangala 4th Block,Koramangala 4th Block
+201,Koramangala 4th Block,Koramangala 5th Block
+202,Koramangala 4th Block,Koramangala 6th Block
+203,Koramangala 4th Block,Koramangala 7th Block
+204,Koramangala 5th Block,BTM
+205,Koramangala 5th Block,Basavanagudi
+206,Koramangala 5th Block,Brigade Road
+207,Koramangala 5th Block,Frazer Town
+208,Koramangala 5th Block,Jayanagar
+209,Koramangala 5th Block,Koramangala 4th Block
+210,Koramangala 5th Block,Koramangala 5th Block
+211,Koramangala 5th Block,Koramangala 6th Block
+212,Koramangala 5th Block,Koramangala 7th Block
+213,Koramangala 6th Block,BTM
+214,Koramangala 6th Block,Brigade Road
+215,Koramangala 6th Block,HSR
+216,Koramangala 6th Block,Jayanagar
+217,Koramangala 6th Block,Koramangala 4th Block
+218,Koramangala 6th Block,Koramangala 5th Block
+219,Koramangala 6th Block,Koramangala 6th Block
+220,Koramangala 7th Block,BTM
+221,Koramangala 7th Block,Basavanagudi
+222,Koramangala 7th Block,Brigade Road
+223,Koramangala 7th Block,Jayanagar
+224,Koramangala 7th Block,Koramangala 4th Block
+225,Koramangala 7th Block,Koramangala 5th Block
+226,Koramangala 7th Block,Koramangala 6th Block
+227,Koramangala 7th Block,Koramangala 7th Block
+228,Koramangala 8th Block,BTM
+229,Koramangala 8th Block,Basavanagudi
+230,Koramangala 8th Block,Brigade Road
+231,Koramangala 8th Block,Electronic City
+232,Koramangala 8th Block,Koramangala 4th Block
+233,Koramangala 8th Block,Koramangala 5th Block
+234,Koramangala 8th Block,Koramangala 6th Block
+235,Kumaraswamy Layout,Banashankari
+236,Kumaraswamy Layout,Bannerghatta Road
+237,Kumaraswamy Layout,Brigade Road
+238,Kumaraswamy Layout,JP Nagar
+239,Langford Town,Brigade Road
+240,Lavelle Road,Brigade Road
+241,Lavelle Road,Church Street
+242,Lavelle Road,Lavelle Road
+243,Lavelle Road,MG Road
+244,MG Road,Brigade Road
+245,MG Road,Church Street
+246,MG Road,Frazer Town
+247,MG Road,Indiranagar
+248,MG Road,Lavelle Road
+249,MG Road,MG Road
+250,MG Road,Residency Road
+251,Magadi Road,Malleshwaram
+252,Magadi Road,Rajajinagar
+253,Majestic,Brigade Road
+254,Majestic,Church Street
+255,Majestic,Lavelle Road
+256,Majestic,Malleshwaram
+257,Majestic,Rajajinagar
+258,Malleshwaram,Brigade Road
+259,Malleshwaram,Lavelle Road
+260,Malleshwaram,Malleshwaram
+261,Malleshwaram,Rajajinagar
+262,Marathahalli,BTM
+263,Marathahalli,Bannerghatta Road
+264,Marathahalli,Basavanagudi
+265,Marathahalli,Bellandur
+266,Marathahalli,Brookefield
+267,Marathahalli,HSR
+268,Marathahalli,Indiranagar
+269,Marathahalli,Marathahalli
+270,Marathahalli,Sarjapur Road
+271,Marathahalli,Whitefield
+272,Mysore Road,Banashankari
+273,Nagarbhavi,Banashankari
+274,Nagarbhavi,Kammanahalli
+275,Nagarbhavi,Koramangala 4th Block
+276,Nagarbhavi,Rajajinagar
+277,Nagawara,Frazer Town
+278,Nagawara,Kalyan Nagar
+279,Nagawara,Kammanahalli
+280,New BEL Road,Frazer Town
+281,New BEL Road,Kalyan Nagar
+282,New BEL Road,Malleshwaram
+283,New BEL Road,New BEL Road
+284,North Bangalore,Frazer Town
+285,North Bangalore,Kalyan Nagar
+286,North Bangalore,New BEL Road
+287,Old Airport Road,Bellandur
+288,Old Airport Road,Brigade Road
+289,Old Airport Road,Brookefield
+290,Old Airport Road,Indiranagar
+291,Old Airport Road,Koramangala 4th Block
+292,Old Airport Road,Koramangala 6th Block
+293,Old Airport Road,Marathahalli
+294,Old Airport Road,Old Airport Road
+295,Old Madras Road,Brigade Road
+296,Old Madras Road,Indiranagar
+297,Old Madras Road,Kammanahalli
+298,Old Madras Road,Old Airport Road
+299,Peenya,Rajajinagar
+300,RT Nagar,Bellandur
+301,RT Nagar,Church Street
+302,RT Nagar,Frazer Town
+303,RT Nagar,Lavelle Road
+304,RT Nagar,Malleshwaram
+305,Race Course Road,Brigade Road
+306,Race Course Road,Church Street
+307,Race Course Road,Frazer Town
+308,Race Course Road,Lavelle Road
+309,Race Course Road,Malleshwaram
+310,Rajajinagar,BTM
+311,Rajajinagar,Malleshwaram
+312,Rajajinagar,Rajajinagar
+313,Rajarajeshwari Nagar,Banashankari
+314,Rammurthy Nagar,HSR
+315,Rammurthy Nagar,Kalyan Nagar
+316,Rammurthy Nagar,Kammanahalli
+317,Residency Road,Brigade Road
+318,Residency Road,Church Street
+319,Residency Road,Lavelle Road
+320,Residency Road,MG Road
+321,Residency Road,Residency Road
+322,Richmond Road,Basavanagudi
+323,Richmond Road,Brigade Road
+324,Richmond Road,Church Street
+325,Richmond Road,Koramangala 4th Block
+326,Richmond Road,Koramangala 7th Block
+327,Richmond Road,Lavelle Road
+328,Richmond Road,Residency Road
+329,Sadashiv Nagar,Malleshwaram
+330,Sadashiv Nagar,Rajajinagar
+331,Sahakara Nagar,New BEL Road
+332,Sanjay Nagar,Brigade Road
+333,Sanjay Nagar,Malleshwaram
+334,Sanjay Nagar,New BEL Road
+335,Sankey Road,Lavelle Road
+336,Sankey Road,Malleshwaram
+337,Sarjapur Road,Bannerghatta Road
+338,Sarjapur Road,Bellandur
+339,Sarjapur Road,HSR
+340,Sarjapur Road,Sarjapur Road
+341,Seshadripuram,Brigade Road
+342,Seshadripuram,Church Street
+343,Seshadripuram,Lavelle Road
+344,Seshadripuram,Malleshwaram
+345,Seshadripuram,Rajajinagar
+346,Seshadripuram,Residency Road
+347,Shanti Nagar,Basavanagudi
+348,Shanti Nagar,Brigade Road
+349,Shanti Nagar,Church Street
+350,Shanti Nagar,Lavelle Road
+351,Shanti Nagar,Residency Road
+352,Shivajinagar,Brigade Road
+353,Shivajinagar,Church Street
+354,Shivajinagar,Frazer Town
+355,Shivajinagar,Lavelle Road
+356,Shivajinagar,MG Road
+357,South Bangalore,BTM
+358,South Bangalore,Banashankari
+359,South Bangalore,Bannerghatta Road
+360,South Bangalore,Bellandur
+361,South Bangalore,Electronic City
+362,South Bangalore,Frazer Town
+363,South Bangalore,HSR
+364,South Bangalore,Jayanagar
+365,St. Marks Road,Brigade Road
+366,St. Marks Road,Church Street
+367,St. Marks Road,Lavelle Road
+368,Thippasandra,Indiranagar
+369,Thippasandra,Marathahalli
+370,Thippasandra,Old Airport Road
+371,Ulsoor,Brigade Road
+372,Ulsoor,Church Street
+373,Ulsoor,Frazer Town
+374,Ulsoor,Indiranagar
+375,Ulsoor,Lavelle Road
+376,Ulsoor,MG Road
+377,Unknown,Bannerghatta Road
+378,Unknown,Electronic City
+379,Unknown,HSR
+380,Unknown,Kammanahalli
+381,Unknown,Koramangala 4th Block
+382,Unknown,Koramangala 6th Block
+383,Unknown,Malleshwaram
+384,Unknown,Marathahalli
+385,Unknown,Rajajinagar
+386,Uttarahalli,Banashankari
+387,Uttarahalli,Brigade Road
+388,"Varthur Main Road, Whitefield",Brookefield
+389,"Varthur Main Road, Whitefield",Marathahalli
+390,"Varthur Main Road, Whitefield",Whitefield
+391,Vasanth Nagar,Brigade Road
+392,Vasanth Nagar,Church Street
+393,Vasanth Nagar,Frazer Town
+394,Vasanth Nagar,Lavelle Road
+395,Vasanth Nagar,Malleshwaram
+396,Vijay Nagar,Banashankari
+397,Vijay Nagar,Brigade Road
+398,Vijay Nagar,Rajajinagar
+399,West Bangalore,Malleshwaram
+400,West Bangalore,Rajajinagar
+401,Whitefield,Bellandur
+402,Whitefield,Brigade Road
+403,Whitefield,Brookefield
+404,Whitefield,Indiranagar
+405,Whitefield,Koramangala 7th Block
+406,Whitefield,Marathahalli
+407,Whitefield,Whitefield
+408,Wilson Garden,Basavanagudi
+409,Wilson Garden,Brigade Road
+410,Wilson Garden,Jayanagar
+411,Wilson Garden,Koramangala 7th Block
+412,Wilson Garden,Lavelle Road
+413,Wilson Garden,Residency Road
+414,Yelahanka,Malleshwaram
+415,Yelahanka,New BEL Road
+416,Yeshwantpur,Malleshwaram
+417,Yeshwantpur,New BEL Road

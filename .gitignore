@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large / intermediate datasets (raw zomato.csv exceeds GitHub's 100 MB limit)
+data/zomato.csv
+data/cleaned_zomato.csv
+src/notebooks/*.csv

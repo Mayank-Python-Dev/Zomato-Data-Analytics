@@ -1,0 +1,95 @@
+rest_type_sk,rest_type
+1,Bakery
+2,"Bakery, Beverage Shop"
+3,"Bakery, Cafe"
+4,"Bakery, Dessert Parlor"
+5,"Bakery, Food Court"
+6,"Bakery, Kiosk"
+7,"Bakery, Quick Bites"
+8,"Bakery, Sweet Shop"
+9,Bar
+10,"Bar, Cafe"
+11,"Bar, Casual Dining"
+12,"Bar, Lounge"
+13,"Bar, Pub"
+14,"Bar, Quick Bites"
+15,Beverage Shop
+16,"Beverage Shop, Cafe"
+17,"Beverage Shop, Dessert Parlor"
+18,"Beverage Shop, Quick Bites"
+19,Bhojanalya
+20,Cafe
+21,"Cafe, Bakery"
+22,"Cafe, Bar"
+23,"Cafe, Casual Dining"
+24,"Cafe, Dessert Parlor"
+25,"Cafe, Food Court"
+26,"Cafe, Lounge"
+27,"Cafe, Quick Bites"
+28,Casual Dining
+29,"Casual Dining, Bar"
+30,"Casual Dining, Cafe"
+31,"Casual Dining, Irani Cafee"
+32,"Casual Dining, Lounge"
+33,"Casual Dining, Microbrewery"
+34,"Casual Dining, Pub"
+35,"Casual Dining, Quick Bites"
+36,"Casual Dining, Sweet Shop"
+37,Club
+38,"Club, Casual Dining"
+39,Confectionery
+40,Delivery
+41,Dessert Parlor
+42,"Dessert Parlor, Bakery"
+43,"Dessert Parlor, Beverage Shop"
+44,"Dessert Parlor, Cafe"
+45,"Dessert Parlor, Food Court"
+46,"Dessert Parlor, Kiosk"
+47,"Dessert Parlor, Quick Bites"
+48,"Dessert Parlor, Sweet Shop"
+49,Dhaba
+50,Fine Dining
+51,"Fine Dining, Bar"
+52,"Fine Dining, Lounge"
+53,"Fine Dining, Microbrewery"
+54,Food Court
+55,"Food Court, Beverage Shop"
+56,"Food Court, Casual Dining"
+57,"Food Court, Dessert Parlor"
+58,"Food Court, Quick Bites"
+59,Food Truck
+60,Kiosk
+61,Lounge
+62,"Lounge, Bar"
+63,"Lounge, Cafe"
+64,"Lounge, Casual Dining"
+65,"Lounge, Microbrewery"
+66,Mess
+67,"Mess, Quick Bites"
+68,Microbrewery
+69,"Microbrewery, Bar"
+70,"Microbrewery, Casual Dining"
+71,"Microbrewery, Lounge"
+72,"Microbrewery, Pub"
+73,Pop Up
+74,Pub
+75,"Pub, Bar"
+76,"Pub, Cafe"
+77,"Pub, Casual Dining"
+78,"Pub, Microbrewery"
+79,Quick Bites
+80,"Quick Bites, Bakery"
+81,"Quick Bites, Beverage Shop"
+82,"Quick Bites, Cafe"
+83,"Quick Bites, Dessert Parlor"
+84,"Quick Bites, Food Court"
+85,"Quick Bites, Kiosk"
+86,"Quick Bites, Meat Shop"
+87,"Quick Bites, Mess"
+88,"Quick Bites, Sweet Shop"
+89,Sweet Shop
+90,"Sweet Shop, Dessert Parlor"
+91,"Sweet Shop, Quick Bites"
+92,Takeaway
+93,"Takeaway, Delivery"
+94,Unknown
